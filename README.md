@@ -1,4 +1,4 @@
-# Darumi - «Ahorrar tiene su premio»
+# Darumi3 - «Ahorrar tiene su premio»
 
 <p align="center">
   <img src="icono.png" alt="Descripción" width="220" />
